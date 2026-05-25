@@ -1,0 +1,192 @@
+{
+  "version": "2026-05",
+  "last_updated": "2026-05-25",
+  "categories": {
+    "fast_mana_early": {
+      "bracket_level": 4,
+      "label": "Fast mana early game",
+      "cards": [
+        "Mox Diamond", "Mana Crypt", "Ancient Tomb", "Dark Ritual",
+        "Lotus Petal", "Rite of Flame", "Mishra's Workshop", "Chrome Mox",
+        "Mox Opal", "Jeweled Lotus", "Mox Amber", "Lion's Eye Diamond"
+      ]
+    },
+    "fast_mana_mid_late": {
+      "bracket_level": 3,
+      "label": "Fast mana mid/late",
+      "cards": [
+        "Pyretic Ritual", "Mana Geyser", "Desperate Ritual",
+        "Seething Song", "Cabal Ritual"
+      ]
+    },
+    "sol_ring": {
+      "bracket_level": 4,
+      "label": "Sol Ring",
+      "cards": ["Sol Ring"]
+    },
+    "free_counters": {
+      "bracket_level": 4,
+      "label": "Contres gratuits",
+      "cards": [
+        "Force of Will", "Force of Negation", "Pact of Negation",
+        "Fierce Guardianship", "Misdirection", "Mental Misstep",
+        "Deflecting Swat"
+      ]
+    },
+    "free_spells_non_counter": {
+      "bracket_level": 3,
+      "label": "Sorts gratuits non-contre",
+      "cards": [
+        "Force of Vigor", "Snapback", "Slip Out the Back", "Daze",
+        "Foil", "Force of Despair", "Force of Rage"
+      ]
+    },
+    "one_mana_counters": {
+      "bracket_level": 3,
+      "label": "Contres à 1 mana",
+      "cards": [
+        "Swan Song", "An Offer You Can't Refuse", "Spell Pierce",
+        "Flusterstorm", "Dispel"
+      ]
+    },
+    "stax_pieces": {
+      "bracket_level": 4,
+      "label": "Stax",
+      "cards": [
+        "Winter Orb", "Static Orb", "Smokestack", "Rule of Law",
+        "Drannith Magistrate", "Opposition Agent",
+        "Thalia, Guardian of Thraben", "Sphere of Resistance",
+        "Trinisphere", "Blood Moon", "Magus of the Moon",
+        "Collector Ouphe", "Null Rod", "Stony Silence",
+        "Cursed Totem", "Linvala, Keeper of Silence"
+      ]
+    },
+    "uncounterable": {
+      "bracket_level": 4,
+      "label": "Rendre incontrable",
+      "cards": [
+        "Cavern of Souls", "Boseiju, Who Shelters All",
+        "Conqueror's Flail", "Prowling Serpopard",
+        "Allosaurus Shepherd", "Vexing Shusher", "Mistrise Village"
+      ]
+    },
+    "utility_lands_no_mana": {
+      "bracket_level": 4,
+      "label": "Terrains à effet sans mana",
+      "cards": [
+        "The Tabernacle at Pendrell Vale", "Glacial Chasm",
+        "Bazaar of Baghdad", "Karakas", "Maze of Ith"
+      ]
+    },
+    "fetchlands": {
+      "bracket_level": 3,
+      "label": "Fetchlands",
+      "cards": [
+        "Flooded Strand", "Polluted Delta", "Bloodstained Mire",
+        "Wooded Foothills", "Windswept Heath", "Marsh Flats",
+        "Scalding Tarn", "Verdant Catacombs", "Arid Mesa",
+        "Misty Rainforest", "Prismatic Vista", "Fabled Passage"
+      ]
+    },
+    "table_triggered_advantage": {
+      "bracket_level": 3,
+      "label": "Avantage déclenché sur la table",
+      "cards": [
+        "Rhystic Study", "Esper Sentinel", "Mystic Remora",
+        "Smothering Tithe", "Ledger Shredder", "Stinging Study",
+        "Trouble in Pairs"
+      ]
+    },
+    "mana_drain": {
+      "bracket_level": 3,
+      "label": "Mana Drain",
+      "cards": ["Mana Drain"]
+    },
+    "asymmetric_wraths": {
+      "bracket_level": 3,
+      "label": "Colères asymétriques",
+      "cards": [
+        "Toxic Deluge", "Cyclonic Rift", "Plague Wind", "Farewell",
+        "In Garruk's Wake", "Tergrid's Shadow"
+      ]
+    },
+    "mass_draw_engines": {
+      "bracket_level": 3,
+      "label": "Moteurs de pioche de masse",
+      "cards": [
+        "Skullclamp", "Curiosity", "The One Ring", "Mystic Forge",
+        "Bolas's Citadel", "Sensei's Divining Top", "Necropotence",
+        "Sylvan Library", "Reliquary Tower", "Greater Good"
+      ]
+    },
+    "extra_turns": {
+      "bracket_level": 3,
+      "label": "Tours supplémentaires",
+      "detection": "oracle_text",
+      "pattern": "extra turn"
+    },
+    "extra_phases": {
+      "bracket_level": 3,
+      "label": "Phases supplémentaires",
+      "detection": "oracle_text",
+      "pattern": "additional (combat|main) phase"
+    },
+    "doublers": {
+      "bracket_level": 3,
+      "label": "Permanents doubleurs",
+      "cards": [
+        "Doubling Season", "Parallel Lives", "Anointed Procession",
+        "Hardened Scales", "Strionic Resonator", "Panharmonicon",
+        "Mondrak, Glory Dominus", "Primal Vigor", "Annie Joins Up"
+      ]
+    },
+    "reanimate_card": {
+      "bracket_level": 3,
+      "label": "Reanimate (la carte)",
+      "cards": ["Reanimate"]
+    },
+    "mass_mana_generators": {
+      "bracket_level": 3,
+      "label": "Générateurs de mana de masse",
+      "cards": [
+        "Cabal Coffers", "Nykthos, Shrine to Nyx",
+        "Itlimoc, Cradle of the Sun", "Gaea's Cradle",
+        "Growing Rites of Itlimoc", "Vorinclex, Voice of Hunger",
+        "Mana Reflection", "Priest of Titania", "Elvish Archdruid",
+        "Selvala, Heart of the Wilds", "Cradle of Vitality"
+      ]
+    },
+    "mass_land_denial": {
+      "bracket_level": 4,
+      "label": "Mass land denial",
+      "cards": [
+        "Armageddon", "Ravages of War", "Catastrophe", "Wildfire",
+        "Jokulhaups", "Obliterate", "Cataclysm"
+      ],
+      "detection_extra": "oracle_text",
+      "pattern": "destroy all lands"
+    },
+    "eminence": {
+      "bracket_level": 4,
+      "label": "Éminence",
+      "detection": "oracle_text",
+      "pattern": "eminence"
+    },
+    "win_on_spot": {
+      "bracket_level": 3,
+      "label": "Win on the spot / finishers",
+      "cards": [
+        "Craterhoof Behemoth", "Insurrection", "Mizzix's Mastery",
+        "Torment of Hailfire", "Exsanguinate", "Finale of Devastation",
+        "Triumph of the Hordes", "Pact Weapon", "Comet Storm"
+      ]
+    }
+  },
+  "tutors": {
+    "bracket_level": 4,
+    "label": "Tutors",
+    "detection": "oracle_text",
+    "pattern": "search your library for a (?!basic land)",
+    "exceptions_type_line": ["Land"]
+  }
+}
